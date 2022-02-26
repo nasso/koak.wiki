@@ -8,7 +8,7 @@ Installing the right version of LLVM on your machine might be quite challenging.
 sudo apt-get install llvm-9-dev
 ```
 
-The previous command will install tools as `llvm-*-9` (e.g. `llvm-config-9`). If you want to have them available under `llvm-*` instead (not necessary), you can use `update-alternatives`:
+The previous command will install tools as `llvm-*-9` (e.g. `llvm-config-9`). If you want to have them available under `llvm-*` instead (**not necessary**), you can use `update-alternatives`:
 
 ```sh
 sudo update-alternatives \
